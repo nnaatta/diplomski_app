@@ -758,32 +758,38 @@
     "meta_description": "Sports fields, recreational facilities and outdoor activities in Han Pijesak."
   },
   "vjerski_objekti": {
-    "hero_naslov": "Religious Sites",
-    "hero_podnaslov": "in the Han Pijesak municipality",
-    "uvod_naslov": "The Religious Heritage of Han Pijesak",
-    "uvod_tekst": "The Han Pijesak area is characterized by a rich, if modest in number, religious heritage that bears witness to a long history and the coexistence of different cultures and faiths. The municipality is home to Orthodox and Islamic religious sites, as well as significant religious landmarks of historical and cultural value.",
-    "pogledaj_na_mapi": "View on map",
-    "objekat_1_naziv": "Church of Saint Panteleimon the Great Martyr",
-    "objekat_1_tip": "Orthodox religious site",
-    "objekat_1_opis": "The Church of Saint Panteleimon the Great Martyr is a Serbian Orthodox church located in Han Pijesak, in the Republic of Srpska. It belongs to the Diocese of Zvornik and Tuzla and serves as the seat of the parish. The original church in Han Pijesak was built in 1923, with King Alexander I Karađorđević personally serving as its godfather — he frequently stayed at his residence in Han Pijesak. The old church was bombed and destroyed by the Ustasha forces in 1942; only three bells survived. Construction of the new single-nave church began in 1972 and was completed in 1979.",
-    "objekat_1_alt_1": "Church of Saint Panteleimon — Han Pijesak",
-    "objekat_1_alt_2": "Church of Saint Panteleimon",
-    "objekat_2_naziv": "Church of Saints Constantine and Helena",
-    "objekat_2_tip": "Orthodox religious site",
-    "objekat_2_opis": "Between the First and Second World Wars, the village of Džimrije had a log church dedicated to Saints Constantine and Helena. Restoration and construction of the new church began in July 2000 and was completed in 2002. The land for the church was donated by the Mandić family from Han Pijesak. The church was consecrated by Bishop Vasilije of Zvornik-Tuzla and Bishop Longin of America, on the eve of the church's patron saint day on 2 June 2002.",
-    "objekat_2_alt_1": "Church in Džimrije",
-    "objekat_3_naziv": "Pjenovac Monastery",
-    "objekat_3_tip": "Orthodox religious site",
-    "objekat_3_opis": "The monastery at Pjenovac is dedicated to the Beheading of Saint John the Baptist. It was built from early May 2001 to early June 2002. Construction was funded by believers and businesses from the Han Pijesak municipality and municipalities across the Republic of Srpska, as well as members of the diaspora. The iconostasis, icons and frescoes were created by academic painter Milan Nikolić from Šabac. Near the present-day monastery stood a small monastery that was destroyed with the arrival of the Ottomans.",
-    "objekat_3_alt_1": "Pjenovac Monastery",
-    "objekat_3_alt_2": "Pjenovac Monastery — detail",
-    "objekat_4_naziv": "Mosque in Nevačka",
-    "objekat_4_tip": "Islamic religious site",
-    "objekat_4_opis": "One of the oldest Islamic buildings in the area dates back to the 19th century. Following destruction during the wartime events, the mosque was restored and today serves its purpose once again, standing as an important symbol of return and the renewal of life in this region.",
-    "objekat_4_alt_1": "Mosque in Nevačka",
-    "meta_title": "Religious sites",
-    "meta_description": "Visit churches and religious sites in the Han Pijesak municipality."
-  },
+  "grupa_pravoslavni": "Orthodox churches",
+  "grupa_islamski": "Mosques",
+  "galerija_naslov": "Gallery",
+
+  "objekat_1_tip": "Church",
+  "objekat_1_naziv": "Church of the Holy Great Martyr Panteleimon",
+  "objekat_1_opis": "The Church of the Holy Great Martyr Panteleimon is located in Han Pijesak and is one of the important symbols of the religious and cultural life of this region. The original church was built in 1923, and its godfather was King Alexander I Karađorđević, who often stayed in Han Pijesak. After the original church was destroyed in 1942, construction of a new one began in 1972. Today the church remains an important gathering place for believers and a guardian of the spiritual tradition of this area.",
+
+  "objekat_3_tip": "Monastery",
+  "objekat_3_naziv": "Monastery of Saint John the Baptist – Pjenovac",
+  "objekat_3_opis": "The Monastery of Saint John the Baptist is located in the village of Pjenovac, in a natural setting typical of the Han Pijesak area. The present church was built between 2001 and 2002, and in 2010 it was declared a monastery. It is dedicated to the Beheading of Saint John the Baptist and is an important place of Orthodox spiritual life. The combination of religious heritage and a peaceful natural setting makes it an interesting destination for visitors who wish to discover the spiritual and cultural heritage of this region.",
+
+  "objekat_2_tip": "Church",
+  "objekat_2_naziv": "Church of Saint Emperor Constantine and Empress Helena – Džimrije",
+  "objekat_2_opis": "The Church of Saint Emperor Constantine and Empress Helena is located in the village of Džimrije and bears witness to the long Orthodox tradition of this area. A log church once stood on this site, existing between the two world wars. Construction of the new church began in 2000 and was completed in 2002, thanks to the donations of believers and the support of the local population. The church is an important spiritual place for the residents of Džimrije and the surrounding villages.",
+
+  "objekat_4_tip": "Mosque",
+  "objekat_4_naziv": "Mosque in Nevačka",
+  "objekat_4_opis": "The mosque in Nevačka is part of the Islamic religious and cultural heritage of the municipality of Han Pijesak. According to available data from the Islamic Community, its history dates back to the second half of the 19th century, with the year of construction given as approximately 1873. The mosque was destroyed during the war in Bosnia and Herzegovina and was rebuilt in 2019. Its reconstruction is an important contribution to preserving the religious tradition and cultural identity of the local community.",
+
+  "objekat_5_tip": "Mosque",
+  "objekat_5_naziv": "Mosque in Podžeplje",
+  "objekat_5_opis": "The mosque in Podžeplje is part of the religious heritage of the Muslim population in the municipality of Han Pijesak. Podžeplje is also known for its old Muslim cemetery, which bears witness to the historical presence and life of the Muslim community in this region. These sites are important for learning about the cultural diversity and history of the population of Han Pijesak and its surroundings.",
+
+  "objekat_6_tip": "Mosque",
+  "objekat_6_naziv": "Mosque in Gođenje",
+  "objekat_6_opis": "The mosque in the village of Gođenje is part of the religious heritage of the Han Pijesak area and its surroundings. Set in a rural landscape, it is connected to the tradition and religious life of the local population. The Gođenje area belongs to the wider historical and geographical space of eastern Bosnia, whose cultural heritage is marked by the meeting of different traditions. The mosque is a potentially significant site for learning about the religious and cultural history of this region.",
+
+  "objekat_7_tip": "Mosque",
+  "objekat_7_naziv": "Mosque in Rubinići",
+  "objekat_7_opis": "The mosque in Rubinići is part of the effort to preserve and restore the religious life of the local community in the municipality of Han Pijesak. The initiative for its construction attracted support from local residents, people from the diaspora and other donors. According to data published in 2023, the land for construction was donated by the Šegić family, and people from neighbouring communities also took part in raising funds. The project is an example of joint commitment to preserving religious tradition and restoring life in rural areas."
+},
   "zdravstveni_turizam": {
     "hero_bedz": "Climatic Health Resort",
     "hero_naslov": "Breathe the True Mountain Air",
