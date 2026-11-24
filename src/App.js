@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import "./App.css";
 import { AuthProvider } from "./pages/adminPage/context/AuthContext";
+import ScrollToTop from "./components/ScrollToTop";
 
 // Admin
 import Admin from "./pages/adminPage/Admin";
@@ -38,6 +39,7 @@ function App() {
   return (
     <HelmetProvider>
       <BrowserRouter>
+      <ScrollToTop />
       <AuthProvider>
         <Routes>
 

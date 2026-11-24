@@ -852,37 +852,39 @@
     "meta_description": "Sportski tereni, rekreativni sadržaji i aktivnosti na otvorenom u Han Pijesku."
   },
   "vjerski_objekti": {
+    "hero_naslov":"Vjerski objekti",
+    "hero_podnaslov":"Na teritoriji Han Pijeska",
   "grupa_pravoslavni": "Pravoslavni hramovi",
   "grupa_islamski": "Džamije",
   "galerija_naslov": "Galerija",
-
   "objekat_1_tip": "Hram",
   "objekat_1_naziv": "Hram Svetog velikomučenika Pantelejmona",
   "objekat_1_opis": "Hram Svetog velikomučenika Pantelejmona nalazi se u Han Pijesku i predstavlja jedan od značajnih simbola vjerskog i kulturnog života ovog kraja. Prvobitna crkva izgrađena je 1923. godine, a njen kum bio je kralj Aleksandar I Karađorđević, koji je često boravio u Han Pijesku. Nakon što je prvobitni hram stradao 1942. godine, izgradnja novog započela je 1972. godine. Hram i danas predstavlja važno mjesto okupljanja vjernika i čuvar je duhovne tradicije ovog područja.",
-
   "objekat_3_tip": "Manastir",
   "objekat_3_naziv": "Manastir Svetog Jovana Krstitelja – Pjenovac",
   "objekat_3_opis": "Manastir Svetog Jovana Krstitelja nalazi se u selu Pjenovac, u prirodnom okruženju karakterističnom za područje Han Pijeska. Današnji hram izgrađen je između 2001. i 2002. godine, a 2010. godine proglašen je manastirom. Posvećen je Usjekovanju glave Svetog Jovana Krstitelja i predstavlja značajno mjesto pravoslavnog duhovnog života. Spoj vjerskog nasljeđa i mirnog prirodnog ambijenta čini ga zanimljivim odredištem za posjetioce koji žele upoznati duhovnu i kulturnu baštinu ovog kraja.",
-
   "objekat_2_tip": "Hram",
   "objekat_2_naziv": "Hram Svetog cara Konstantina i carice Jelene – Džimrije",
   "objekat_2_opis": "Hram Svetog cara Konstantina i carice Jelene nalazi se u selu Džimrije i svjedoči o dugoj pravoslavnoj tradiciji ovog područja. Na ovom mjestu ranije se nalazila crkva brvnara, koja je postojala između dva svjetska rata. Izgradnja novog hrama započela je 2000. godine, a završena je 2002. godine, zahvaljujući prilozima vjernika i podršci lokalnog stanovništva. Hram predstavlja značajno duhovno mjesto za mještane Džimrija i okolnih sela.",
-
   "objekat_4_tip": "Džamija",
   "objekat_4_naziv": "Džamija u Nevačkoj",
   "objekat_4_opis": "Džamija u Nevačkoj dio je islamskog vjerskog i kulturnog nasljeđa opštine Han Pijesak. Prema dostupnim podacima Islamske zajednice, njena istorija seže u drugu polovinu 19. vijeka, a kao godina izgradnje navodi se približno 1873. Džamija je tokom rata u Bosni i Hercegovini srušena, a obnovljena je 2019. godine. Njena obnova predstavlja važan doprinos očuvanju vjerske tradicije i kulturnog identiteta lokalne zajednice.",
-
   "objekat_5_tip": "Džamija",
   "objekat_5_naziv": "Džamija u Podžeplju",
   "objekat_5_opis": "Džamija u Podžeplju predstavlja dio vjerskog nasljeđa muslimanskog stanovništva na području opštine Han Pijesak. Podžeplje je poznato i po starom muslimanskom groblju, koje svjedoči o istorijskom prisustvu i životu muslimanske zajednice u ovom kraju. Ovi lokaliteti imaju značaj za upoznavanje kulturne raznolikosti i istorije stanovništva Han Pijeska i njegove okoline.",
-
   "objekat_6_tip": "Džamija",
   "objekat_6_naziv": "Džamija u Gođenju",
   "objekat_6_opis": "Džamija u selu Gođenje dio je vjerskog nasljeđa područja Han Pijeska i njegove okoline. Smještena u seoskom ambijentu, povezana je sa tradicijom i vjerskim životom lokalnog stanovništva. Područje Gođenja pripada širem istorijskom i geografskom prostoru istočne Bosne, čije kulturno nasljeđe odlikuje susret različitih tradicija. Džamija predstavlja potencijalno značajan lokalitet za upoznavanje vjerske i kulturne istorije ovog kraja.",
-
   "objekat_7_tip": "Džamija",
   "objekat_7_naziv": "Džamija u Rubinićima",
-  "objekat_7_opis": "Džamija u Rubinićima dio je nastojanja da se očuva i obnovi vjerski život lokalne zajednice na području opštine Han Pijesak. Inicijativa za njenu izgradnju privukla je podršku mještana, ljudi iz dijaspore i drugih donatora. Prema objavljenim podacima iz 2023. godine, zemljište za izgradnju poklonila je porodica Šegić, a u prikupljanju pomoći učestvovali su i ljudi iz susjednih zajednica. Projekat predstavlja primjer zajedničkog zalaganja za očuvanje vjerske tradicije i obnovu života u seoskim područjima."
+  "objekat_7_opis": "Džamija u Rubinićima dio je nastojanja da se očuva i obnovi vjerski život lokalne zajednice na području opštine Han Pijesak. Inicijativa za njenu izgradnju privukla je podršku mještana, ljudi iz dijaspore i drugih donatora. Prema objavljenim podacima iz 2023. godine, zemljište za izgradnju poklonila je porodica Šegić, a u prikupljanju pomoći učestvovali su i ljudi iz susjednih zajednica. Projekat predstavlja primjer zajedničkog zalaganja za očuvanje vjerske tradicije i obnovu života u seoskim područjima.",
+  "meta_title": "Vjerski objekti u Han Pijesku | Hramovi, manastir i džamije",
+  "meta_description": "Hramovi, manastir i džamije opštine Han Pijesak: Sveti Pantelejmon, Pjenovac, Džimrije, Nevačka, Podžeplje, Gođenje i Rubinići.",
+  "pogledaj_na_mapi": "Pogledaj na mapi",
+  "zatvori": "Zatvori",
+  "prethodna": "Prethodna slika",
+  "sljedeca": "Sljedeća slika"
+
 },
   "zdravstveni_turizam": {
     "hero_bedz": "Vazdušna banja",

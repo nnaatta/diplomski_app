@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
@@ -9,16 +10,31 @@ import logo from "../assets/logoTO.png";
 
 function MyNavbar() {
   const { t, i18n } = useTranslation();
+  const [expanded, setExpanded] = useState(false);
+
+  // Zatvara mobilni meni kad se klikne na link ili stavku dropdowna
+  // (ne i na naslov dropdowna ni na dugmad za jezik)
+  const zatvoriMeniNaKlik = (e) => {
+    if (e.target.closest("a.nav-link:not(.dropdown-toggle), a.dropdown-item")) {
+      setExpanded(false);
+    }
+  };
 
   return (
-    <Navbar expand="lg" className="moj_navbar" fixed="top">
+    <Navbar
+      expand="lg"
+      className="moj_navbar"
+      fixed="top"
+      expanded={expanded}
+      onToggle={setExpanded}
+    >
       <Container>
         <Navbar.Brand as={NavLink} to="/">
           <img src={logo} alt="Logo" />
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="ms-auto">
+          <Nav className="ms-auto" onClick={zatvoriMeniNaKlik}>
             <Nav.Link as={NavLink} to="/">
               {t("nav.pocetna")}
             </Nav.Link>
@@ -26,7 +42,7 @@ function MyNavbar() {
               {t("nav.o_to")}
             </Nav.Link>
 
-            <Nav.Link as={NavLink} to="/o-Han-Pijesku">
+            <Nav.Link as={NavLink} to="/o-han-pijesku">
               {t("nav.o_han_pijesku")}
             </Nav.Link>
 

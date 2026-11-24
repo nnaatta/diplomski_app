@@ -758,37 +758,38 @@
     "meta_description": "Sports fields, recreational facilities and outdoor activities in Han Pijesak."
   },
   "vjerski_objekti": {
+   "hero_naslov": "Religious Sites",
+   "hero_podnaslov": "In the Municipality of Han Pijesak", 
   "grupa_pravoslavni": "Orthodox churches",
   "grupa_islamski": "Mosques",
   "galerija_naslov": "Gallery",
-
   "objekat_1_tip": "Church",
   "objekat_1_naziv": "Church of the Holy Great Martyr Panteleimon",
   "objekat_1_opis": "The Church of the Holy Great Martyr Panteleimon is located in Han Pijesak and is one of the important symbols of the religious and cultural life of this region. The original church was built in 1923, and its godfather was King Alexander I Karađorđević, who often stayed in Han Pijesak. After the original church was destroyed in 1942, construction of a new one began in 1972. Today the church remains an important gathering place for believers and a guardian of the spiritual tradition of this area.",
-
   "objekat_3_tip": "Monastery",
   "objekat_3_naziv": "Monastery of Saint John the Baptist – Pjenovac",
   "objekat_3_opis": "The Monastery of Saint John the Baptist is located in the village of Pjenovac, in a natural setting typical of the Han Pijesak area. The present church was built between 2001 and 2002, and in 2010 it was declared a monastery. It is dedicated to the Beheading of Saint John the Baptist and is an important place of Orthodox spiritual life. The combination of religious heritage and a peaceful natural setting makes it an interesting destination for visitors who wish to discover the spiritual and cultural heritage of this region.",
-
   "objekat_2_tip": "Church",
   "objekat_2_naziv": "Church of Saint Emperor Constantine and Empress Helena – Džimrije",
   "objekat_2_opis": "The Church of Saint Emperor Constantine and Empress Helena is located in the village of Džimrije and bears witness to the long Orthodox tradition of this area. A log church once stood on this site, existing between the two world wars. Construction of the new church began in 2000 and was completed in 2002, thanks to the donations of believers and the support of the local population. The church is an important spiritual place for the residents of Džimrije and the surrounding villages.",
-
   "objekat_4_tip": "Mosque",
   "objekat_4_naziv": "Mosque in Nevačka",
   "objekat_4_opis": "The mosque in Nevačka is part of the Islamic religious and cultural heritage of the municipality of Han Pijesak. According to available data from the Islamic Community, its history dates back to the second half of the 19th century, with the year of construction given as approximately 1873. The mosque was destroyed during the war in Bosnia and Herzegovina and was rebuilt in 2019. Its reconstruction is an important contribution to preserving the religious tradition and cultural identity of the local community.",
-
   "objekat_5_tip": "Mosque",
   "objekat_5_naziv": "Mosque in Podžeplje",
   "objekat_5_opis": "The mosque in Podžeplje is part of the religious heritage of the Muslim population in the municipality of Han Pijesak. Podžeplje is also known for its old Muslim cemetery, which bears witness to the historical presence and life of the Muslim community in this region. These sites are important for learning about the cultural diversity and history of the population of Han Pijesak and its surroundings.",
-
   "objekat_6_tip": "Mosque",
   "objekat_6_naziv": "Mosque in Gođenje",
   "objekat_6_opis": "The mosque in the village of Gođenje is part of the religious heritage of the Han Pijesak area and its surroundings. Set in a rural landscape, it is connected to the tradition and religious life of the local population. The Gođenje area belongs to the wider historical and geographical space of eastern Bosnia, whose cultural heritage is marked by the meeting of different traditions. The mosque is a potentially significant site for learning about the religious and cultural history of this region.",
-
   "objekat_7_tip": "Mosque",
   "objekat_7_naziv": "Mosque in Rubinići",
-  "objekat_7_opis": "The mosque in Rubinići is part of the effort to preserve and restore the religious life of the local community in the municipality of Han Pijesak. The initiative for its construction attracted support from local residents, people from the diaspora and other donors. According to data published in 2023, the land for construction was donated by the Šegić family, and people from neighbouring communities also took part in raising funds. The project is an example of joint commitment to preserving religious tradition and restoring life in rural areas."
+  "objekat_7_opis": "The mosque in Rubinići is part of the effort to preserve and restore the religious life of the local community in the municipality of Han Pijesak. The initiative for its construction attracted support from local residents, people from the diaspora and other donors. According to data published in 2023, the land for construction was donated by the Šegić family, and people from neighbouring communities also took part in raising funds. The project is an example of joint commitment to preserving religious tradition and restoring life in rural areas.",
+  "meta_title": "Religious Sites in Han Pijesak | Churches, Monastery & Mosques",
+  "meta_description": "Churches, a monastery and mosques of Han Pijesak: St. Panteleimon, Pjenovac, Džimrije, Nevačka, Podžeplje, Gođenje and Rubinići.",
+  "pogledaj_na_mapi": "View on map",
+  "zatvori": "Close",
+  "prethodna": "Previous image",
+  "sljedeca": "Next image"
 },
   "zdravstveni_turizam": {
     "hero_bedz": "Climatic Health Resort",

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./StazaDetalji.css";
-import { useParams, useNavigate } from "react-router-dom";
-import { FaWalking, FaMountain } from "react-icons/fa";
+import { useParams, useNavigate, useLocation } from "react-router-dom";
+import { FaWalking, FaMountain, FaArrowLeft } from "react-icons/fa";
 import { IoMdBicycle } from "react-icons/io";
 import { AiFillThunderbolt } from "react-icons/ai";
 import { GiRoad } from "react-icons/gi";
@@ -29,6 +29,7 @@ function slikaUrl(url) {
 export default function StazaDetalji() {
   const { id }       = useParams();
   const navigate     = useNavigate();
+  const location     = useLocation();
   const { t, i18n }  = useTranslation();
   const lang = i18n.language;
   const [staza, setStaza]     = useState(null);
@@ -51,6 +52,12 @@ export default function StazaDetalji() {
     pjesacka:      <FaWalking />,
     planinska:     <FaMountain />,
     biciklisticka: <IoMdBicycle />,
+  };
+
+  // Ako je stranica otvorena direktno (nema istorije), vodi na listu staza
+  const idiNazad = () => {
+    if (location.key === 'default') navigate('/aktivni-odmor');
+    else navigate(-1);
   };
 
   useEffect(() => {
@@ -88,6 +95,15 @@ export default function StazaDetalji() {
           <div className="SD_hero__placeholder" />
         )}
         <div className="SD_hero__overlay" />
+
+        <button
+          type="button"
+          className="SD_hero__nazad"
+          onClick={idiNazad}
+          aria-label={t('aktivni_odmor.nazad')}
+        >
+          <FaArrowLeft />
+        </button>
 
         <div className="SD_hero__sadrzaj">
           <span className={`SD_hero__tip SD_hero__tip--${tip}`}>
@@ -157,7 +173,7 @@ export default function StazaDetalji() {
           </div>
         </div>
 
-        <button className="SD_nazad" onClick={() => navigate(-1)}>
+        <button className="SD_nazad" onClick={idiNazad}>
           {t('aktivni_odmor.nazad')}
         </button>
       </div>

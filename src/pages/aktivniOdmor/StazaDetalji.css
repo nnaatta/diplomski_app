@@ -44,6 +44,37 @@
   );
 }
 
+/* Strelica za nazad — gornji lijevi ugao */
+.SD_hero__nazad {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  font-size: 1.05rem;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.SD_hero__nazad:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  transform: translateX(-2px);
+}
+
+.SD_hero__nazad:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
 .SD_hero__sadrzaj {
   position: absolute;
   bottom: 0;
@@ -298,6 +329,13 @@
 @media (max-width: 600px) {
   .SD_hero {
     height: 280px;
+  }
+
+  .SD_hero__nazad {
+    top: 0.9rem;
+    left: 0.9rem;
+    width: 2.5rem;
+    height: 2.5rem;
   }
 
   .SD_hero__sadrzaj {
