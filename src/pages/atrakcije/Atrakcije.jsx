@@ -8,6 +8,8 @@ import pecina from "../../assets/komnicaPecina.jpg"
 import vazdusnaBanja from "../../assets/vazdusnaBanja.jpg";
 import vidikovac from "../../assets/ZdravstveniTurizam/slika11.jpg";
 import atrakcijeHero from "../../assets/atrakcijeHero.jpg";
+import atrakcijeHero from "../../assets/Komnica 2.jpg";
+
 
 import { FaMapLocationDot } from "react-icons/fa6";
 import { FaWalking, FaMountain, FaRegCompass, FaSnowflake, FaHandHoldingHeart  } from "react-icons/fa";
@@ -21,7 +23,7 @@ import Seo from "../../components/Seo";
 
 // Mapiranje slika
 const slike = {
-  skakavac, varosnica, pecina, vazdusnaBanja, vidikovac,
+  skakavac, varosnica, pecina, vazdusnaBanja, vidikovac,komnica,
 };
 
 // Mapiranje ikona

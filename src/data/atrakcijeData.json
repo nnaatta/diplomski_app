@@ -84,7 +84,42 @@
         { "ikona": "camera", "labela": "Idealno za", "labela_en": "Ideal for", "vrijednost": "Fotografiju", "vrijednost_en": "Photography" },
         { "ikona": "mountain", "labela": "Doživljaj", "labela_en": "Experience", "vrijednost": "Panoramski pogled", "vrijednost_en": "Panoramic view" }
       ]
+    },
+    {
+  "id": 6,
+  "naziv": "Izletište Komnica",
+  "naziv_en": "Komnica Picnic Area",
+  "slikaKey": "komnica",
+  "opis": "Izletište Komnica jedno je od najuređenijih i najprepoznatljivijih mjesta za odmor i boravak u prirodi na području opštine Han Pijesak. Smješteno u ambijentu bogatom šumom i čistim planinskim vazduhom, posjetiocima pruža idealne uslove za odmor, rekreaciju i druženje. Izletište pripada Šumskom gazdinstvu „Visočnik“ Han Pijesak, koje posluje u sastavu JPŠ „Šume Republike Srpske“, a njime gazduje Radna jedinica Plane. U njegovoj blizini nalaze se i drugi prirodni lokaliteti koji dodatno obogaćuju turističku ponudu ovog područja. Komnica predstavlja idealno mjesto za upoznavanje prirodnih ljepota Han Pijeska i uživanje u mirnom planinskom ambijentu.",
+  "opis_en": "Komnica Picnic Area is one of the most well-maintained and recognizable places for relaxation and outdoor activities in the municipality of Han Pijesak. Surrounded by forests and fresh mountain air, it offers visitors ideal conditions for relaxation, recreation and social gatherings. The picnic area belongs to the „Visočnik“ Forest Management Unit in Han Pijesak, which operates within the Public Forestry Enterprise „Forests of the Republic of Srpska“, and is managed by the Plane Operational Unit. Other natural attractions located nearby further enrich the tourist offer of this area. Komnica is an ideal place to discover the natural beauty of Han Pijesak and enjoy the peaceful mountain surroundings.",
+  "tip": "Izletište",
+  "tip_en": "Picnic Area",
+  "slug": "izletiste-komnica",
+  "gradijent": "linear-gradient(135deg, #dcebd5 0%, #83a97a 50%, #426b4a 100%)",
+  "detalji": [
+    {
+      "ikona": "map",
+      "labela": "Lokacija",
+      "labela_en": "Location",
+      "vrijednost": "Han Pijesak",
+      "vrijednost_en": "Han Pijesak"
+    },
+    {
+      "ikona": "trees",
+      "labela": "Ambijent",
+      "labela_en": "Surroundings",
+      "vrijednost": "Šuma i planinski vazduh",
+      "vrijednost_en": "Forests and fresh mountain air"
+    },
+    {
+      "ikona": "footprints",
+      "labela": "Idealno za",
+      "labela_en": "Ideal for",
+      "vrijednost": "Odmaranje i rekreaciju",
+      "vrijednost_en": "Relaxation and recreation"
     }
+  ]
+}
   ],
   "prirodniSpomenici": [
     {
