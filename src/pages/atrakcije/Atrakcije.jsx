@@ -8,7 +8,7 @@ import pecina from "../../assets/komnicaPecina.jpg"
 import vazdusnaBanja from "../../assets/vazdusnaBanja.jpg";
 import vidikovac from "../../assets/ZdravstveniTurizam/slika11.jpg";
 import atrakcijeHero from "../../assets/atrakcijeHero.jpg";
-import atrakcijeHero from "../../assets/Komnica 2.jpg";
+import komnica from "../../assets/Komnica 2.jpg";
 
 
 import { FaMapLocationDot } from "react-icons/fa6";
