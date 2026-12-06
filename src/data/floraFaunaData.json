@@ -65,11 +65,11 @@
   "divljacSlike": [
     { "slikaKey": "srndac", "opis": "Srndać", "opis_en": "Roe deer (buck)" },
     { "slikaKey": "srna", "opis": "Srna u prirodnom staništu", "opis_en": "Roe deer in its natural habitat" },
-    { "slikaKey": "svinja", "opis": "Divlja svinja na Romaniji", "opis_en": "Wild boar in Romanija" },
+    { "slikaKey": "svinja", "opis": "Divlja svinja na Javor planini", "opis_en": "Wild boar at Javor mountain area" },
     { "slikaKey": "zec", "opis": "Zec", "opis_en": "Hare" }
   ],
   "pticeSlike": [
-    { "slikaKey": "zmijar", "opis": "Planinski orao nad Romanijom", "opis_en": "Mountain eagle over Romanija" },
+    { "slikaKey": "zmijar", "opis": "Planinski orao nad Javorom", "opis_en": "Mountain eagle over Javor" },
     { "slikaKey": "sova", "opis": "Sova u četinarskoj šumi", "opis_en": "Owl in the coniferous forest" },
     { "slikaKey": "djetlic", "opis": "Djetlić na stablu bora", "opis_en": "Woodpecker on a pine tree" }
   ],

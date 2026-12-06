@@ -186,7 +186,7 @@
       },
       {
         "naziv": "Homemade cicvara",
-        "opis": "A traditional mountain dish made from cornmeal, kajmak and young cheese — a classic taste of Romanija."
+        "opis": "A traditional mountain dish made from cornmeal, kajmak and young cheese — a classic taste of this region."
       },
       {
         "naziv": "Homemade cheese and kajmak",
@@ -202,7 +202,7 @@
       },
       {
         "naziv": "Homemade honey",
-        "opis": "Honey from the pastures of Romanija, rich in the aromas of mountain flowers — an ideal souvenir."
+        "opis": "Honey from the pastures of Javor, rich in the aromas of mountain flowers — an ideal souvenir."
       }
     ],
     "meta_title": "Gastronomy",
@@ -315,10 +315,10 @@
     "biljke_podnaslov": "Han Pijesak is home to several rare and legally protected plant species",
     "fauna_hero_bedz": "Fauna",
     "fauna_hero_naslov": "The Animal World of Han Pijesak",
-    "fauna_hero_podnaslov": "The rich fauna of the Romanija forests and mountains",
+    "fauna_hero_podnaslov": "The rich fauna of the Javor forests and mountains",
     "divljac_bedz": "Game",
     "divljac_naslov": "Large and Small Game",
-    "divljac_p1": "The forests of Han Pijesak are home to a rich population of large and small game. Roe deer, wild boar and hare are just some of the species inhabiting the Romanija mountain area. The presence of such rich fauna testifies to a healthy and undisturbed ecosystem.",
+    "divljac_p1": "The forests of Han Pijesak are home to a rich population of large and small game. Roe deer, wild boar and hare are just some of the species inhabiting the Javor mountain area. The presence of such rich fauna testifies to a healthy and undisturbed ecosystem.",
     "divljac_p2": "Hunting is regulated by law, and the \"Studena Gora\" Hunting Association takes care of protecting and managing game populations in the Han Pijesak municipality.",
     "ptice_bedz": "Birds",
     "ptice_naslov": "Mountain Birds",
@@ -592,7 +592,7 @@
     "atrakcije": [
       {
         "naslov": "Karađorđević Castle",
-        "opis": "Built in the early 20th century, the Karađorđević Castle testifies to the rich history of this region and the time when Han Pijesak was the favourite retreat of the royal family. Today it fascinates visitors with its architecture and views of the Romanija landscape.",
+        "opis": "Built in the early 20th century, the Karađorđević Castle testifies to the rich history of this region and the time when Han Pijesak was the favourite retreat of the royal family. Today it fascinates visitors with its architecture and views of the Javor landscape.",
         "tag": "History"
       },
       {
@@ -853,7 +853,7 @@
     "aktivnosti_naslov": "Activities in Nature",
     "aktivnosti_podnaslov": "Discover everything Han Pijesak has to offer",
     "aktivnost_1_naziv": "Hiking",
-    "aktivnost_1_opis": "Trails through the Romanija forest for all fitness levels — from easy walks to demanding ascents.",
+    "aktivnost_1_opis": "Trails through the forest for all fitness levels — from easy walks to demanding ascents.",
     "aktivnost_2_naziv": "Cycling",
     "aktivnost_2_opis": "Over 40 km of marked cycling trails through the unspoiled nature of Han Pijesak.",
     "aktivnost_3_naziv": "Forest Walks",
@@ -862,7 +862,7 @@
     "aktivnost_4_opis": "Han Pijesak offers ideal conditions for complete rest and recovery in an unspoiled mountain setting.",
     "saznaj_vise": "Find out more →",
     "cta_naslov": "Visit Han Pijesak",
-    "cta_tekst": "The mountain climatic health resort awaits you throughout the year — find accommodation and start planning an unforgettable stay in the heart of Romanija.",
+    "cta_tekst": "The mountain climatic health resort awaits you throughout the year — find accommodation and start planning an unforgettable stay in the heart of Javor.",
     "cta_smjestaj": "Find accommodation",
     "cta_kontakt": "Contact us",
     "meta_title": "Health tourism",
@@ -892,7 +892,7 @@
     "z3_opis": "The underground military facility G3, located at the Mala Igrišta peak, is one of the most intriguing sites in the Han Pijesak area. Built in the 1950s as part of the secret military infrastructure of the former Yugoslavia, it served as a communications and command hub. The system of underground passages and rooms extends an estimated 500 to 700 metres, lending the facility a particularly mysterious character. Today it is a fascinating destination for enthusiasts of military history, adventure and the exploration of hidden locations.",
     "z4_naziv": "Grave of Jovan Tandarić",
     "z4_tip": "Historical memorial site",
-    "z4_opis": "The grave of Jovan Tandarić, better known as Jovo Tandarija, is located in the village of Bobica and is a unique site connected to the hajduk history of the Romanija region. Jovan Tandarić is considered the last hajduk of this area, a man whose name has been preserved in local traditions and folk tales. His life symbolises the spirit of freedom, resistance and the legendary hajduk tradition for which Romanija is widely known. Today the site represents a fusion of history, legend and the collective memory of the Romanija region.",
+    "z4_opis": "The grave of Jovan Tandarić, better known as Jovo Tandarija, is located in the village of Bobica and is a unique site connected to the hajduk history of the this region. Jovan Tandarić is considered the last hajduk of this area, a man whose name has been preserved in local traditions and folk tales. His life symbolises the spirit of freedom, resistance and the legendary hajduk tradition for which Javor is widely known. Today the site represents a fusion of history, legend and the collective memory of the this region.",
     "z5_naziv": "Old Town of Pošijak",
     "z5_tip": "Historical site",
     "z5_opis": "The Old Town of Pošijak is one of the oldest known fortifications in the Han Pijesak area and an important witness to the medieval history of the region. It is believed to have been built between the 11th and 12th centuries at a strategically important location near Pjenovac. Its position allowed surveillance of a wide area and control of key routes through the mountainous terrain of eastern Bosnia. Although only the remains of the former fortification survive today, the site still carries a strong historical imprint and attracts lovers of archaeology, history and cultural heritage.",

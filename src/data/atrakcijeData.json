@@ -5,8 +5,8 @@
       "naziv": "Vodopad Skakavac",
       "naziv_en": "Skakavac Waterfall",
       "slikaKey": "skakavac",
-      "opis": "Vodopad Skakavac, smješten u selu Žeravice kod Han Pijeska, predstavlja jednu od najimpresivnijih prirodnih atrakcija Romanijskog kraja. Nastao je djelovanjem vode kroz naslage sedrenih stijena, formirajući jedinstvenu travertinsku strukturu koja podsjeća na prirodni kameni baldahin. Okružen gustom četinarskom šumom i netaknutim planinskim pejzažem, pruža poseban osjećaj mira, svježine i povezanosti s prirodom. Zahvaljujući uređenoj planinarskoj stazi, lokalitet je danas pristupačan posjetiocima i predstavlja nezaobilaznu destinaciju za ljubitelje prirode, fotografije i aktivnog odmora.",
-      "opis_en": "The Skakavac Waterfall, located in the village of Žeravice near Han Pijesak, is one of the most impressive natural attractions of the Romanija region. It was formed by water flowing through layers of travertine rock, creating a unique structure resembling a natural stone canopy. Surrounded by dense coniferous forest and untouched mountain scenery, it offers a special sense of peace, freshness and connection with nature. Thanks to a well-maintained hiking trail, the site is now accessible to visitors and is a must-see destination for lovers of nature, photography and active recreation.",
+      "opis": "Vodopad Skakavac, smješten u selu Žeravice kod Han Pijeska, predstavlja jednu od najimpresivnijih prirodnih atrakcija ovog kraja. Nastao je djelovanjem vode kroz naslage sedrenih stijena, formirajući jedinstvenu travertinsku strukturu koja podsjeća na prirodni kameni baldahin. Okružen gustom četinarskom šumom i netaknutim planinskim pejzažem, pruža poseban osjećaj mira, svježine i povezanosti s prirodom. Zahvaljujući uređenoj planinarskoj stazi, lokalitet je danas pristupačan posjetiocima i predstavlja nezaobilaznu destinaciju za ljubitelje prirode, fotografije i aktivnog odmora.",
+      "opis_en": "The Skakavac Waterfall, located in the village of Žeravice near Han Pijesak, is one of the most impressive natural attractions of the this region. It was formed by water flowing through layers of travertine rock, creating a unique structure resembling a natural stone canopy. Surrounded by dense coniferous forest and untouched mountain scenery, it offers a special sense of peace, freshness and connection with nature. Thanks to a well-maintained hiking trail, the site is now accessible to visitors and is a must-see destination for lovers of nature, photography and active recreation.",
       "tip": "Prirodna atrakcija",
       "tip_en": "Natural Attraction",
       "slug": "vodopad-skakavac",
@@ -73,14 +73,14 @@
       "naziv": "Vidikovci Javora",
       "naziv_en": "Javor Viewpoints",
       "slikaKey": "vidikovac",
-      "opis": "Prirodni vidikovci Romanijskog područja pružaju spektakularne panoramske poglede na planinske lance, šumska prostranstva i doline istočne Bosne. Smješteni na uzvišenim tačkama, predstavljaju idealna mjesta za predah, fotografisanje i uživanje u pejzažu koji se mijenja kroz sva godišnja doba. Posebno su atraktivni u rano jutro i predvečerje, kada svjetlost dodatno naglašava reljef i prirodne kontraste krajolika. Ovi lokaliteti predstavljaju spoj mira, širine prostora i autentične ljepote Romanije.",
-      "opis_en": "The natural viewpoints of the Romanija area offer spectacular panoramic views of mountain ranges, forests and the valleys of eastern Bosnia. Located at elevated points, they are ideal places to rest, take photographs and enjoy a landscape that changes through every season. They are especially attractive in the early morning and at dusk, when the light further highlights the relief and natural contrasts of the landscape. These sites combine peace, open space and the authentic beauty of Romanija.",
+      "opis": "Prirodni vidikovci ovog područja pružaju spektakularne panoramske poglede na planinske lance, šumska prostranstva i doline istočne Bosne. Smješteni na uzvišenim tačkama, predstavljaju idealna mjesta za predah, fotografisanje i uživanje u pejzažu koji se mijenja kroz sva godišnja doba. Posebno su atraktivni u rano jutro i predvečerje, kada svjetlost dodatno naglašava reljef i prirodne kontraste krajolika. Ovi lokaliteti predstavljaju spoj mira, širine prostora i autentične ljepote Javora.",
+      "opis_en": "The natural viewpoints of this area offer spectacular panoramic views of mountain ranges, forests and the valleys of eastern Bosnia. Located at elevated points, they are ideal places to rest, take photographs and enjoy a landscape that changes through every season. They are especially attractive in the early morning and at dusk, when the light further highlights the relief and natural contrasts of the landscape. These sites combine peace, open space and the authentic beauty of Javor.",
       "tip": "Vidikovac",
       "tip_en": "Viewpoint",
       "slug": "romanijski-vidikovci",
       "gradijent": "linear-gradient(135deg, #d6e4f0 0%, #6c91bf 50%, #2d5d7b 100%)",
       "detalji": [
-        { "ikona": "map", "labela": "Područje", "labela_en": "Area", "vrijednost": "Romanija", "vrijednost_en": "Romanija" },
+        { "ikona": "map", "labela": "Područje", "labela_en": "Area", "vrijednost": "Javor", "vrijednost_en": "Javor" },
         { "ikona": "camera", "labela": "Idealno za", "labela_en": "Ideal for", "vrijednost": "Fotografiju", "vrijednost_en": "Photography" },
         { "ikona": "mountain", "labela": "Doživljaj", "labela_en": "Experience", "vrijednost": "Panoramski pogled", "vrijednost_en": "Panoramic view" }
       ]

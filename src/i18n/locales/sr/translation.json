@@ -176,7 +176,7 @@
     "kajmak_cert_2": "WIPO certifikat — zaštićen u 29 zemalja",
     "kajmak_cert_3": "Tradicionalna tehnologija dimljenja",
     "kajmak_cert_4": "Proizvod planine Romanije",
-    "kajmak_poziv": "Posjetite Han Pijesak i kušajte ovaj autentični planinski specijalitet — pravi suvenir koji možete ponijeti kući.",
+    "kajmak_poziv": "Posjetite Han Pijesak i isprobajte ovaj autentični planinski specijalitet — pravi suvenir koji možete ponijeti kući.",
     "spec_naslov": "Ukusi koje morate doživjeti",
     "spec_podnaslov": "Naš predlog je da obavezno probate sljedeće lokalne specijalitete:",
     "specijaliteti": [
@@ -186,7 +186,7 @@
       },
       {
         "naziv": "Domaća cicvara",
-        "opis": "Tradicionalno planinsko jelo od kukuruznog brašna, kajmaka i mladog sira, tradicionalni ukus Romanije."
+        "opis": "Tradicionalno planinsko jelo od kukuruznog brašna, kajmaka i mladog sira, tradicionalni ukus ovog kraja."
       },
       {
         "naziv": "Domaći sir i kajmak",
@@ -202,7 +202,7 @@
       },
       {
         "naziv": "Domaći med",
-        "opis": "Med sa romanijskih pašnjaka, bogat aromama planinskog cvijeća — idealan suvenir."
+        "opis": "Med sa planinskih pašnjaka Javora, bogat aromama planinskog cvijeća — idealan suvenir."
       }
     ],
     "meta_title": "Gastronomija",
@@ -316,10 +316,10 @@
     "biljke_podnaslov": "Han Pijesak je stanište nekoliko rijetkih i zakonski zaštićenih biljnih vrsta",
     "fauna_hero_bedz": "Fauna",
     "fauna_hero_naslov": "Životinjski svijet Han Pijeska",
-    "fauna_hero_podnaslov": "Bogata fauna romanijskih šuma i planina",
+    "fauna_hero_podnaslov": "Bogata fauna šuma i planina Han Pijeska",
     "divljac_bedz": "Divljač",
     "divljac_naslov": "Krupna i sitna divljač",
-    "divljac_p1": "Šume Han Pijeska dom su bogatoj populaciji krupne i sitne divljači. Srndać, srna, divlja svinja i zec samo su neke od vrsta koje nastanjuju romanijsko planinsko područje. Prisustvo ovako bogate faune svjedoči o zdravom i nenarušenom ekosistemu.",
+    "divljac_p1": "Šume Han Pijeska dom su bogatoj populaciji krupne i sitne divljači. Srndać, srna, divlja svinja i zec samo su neke od vrsta koje nastanjuju ovo planinsko područje. Prisustvo ovako bogate faune svjedoči o zdravom i nenarušenom ekosistemu.",
     "divljac_p2": "Lov je regulisan propisima, a Lovačko udruženje \"Studena Gora\" brine o zaštiti i upravljanju populacijama divljači na području opštine Han Pijesak.",
     "ptice_bedz": "Ptice",
     "ptice_naslov": "Planinske ptice",
@@ -491,7 +491,7 @@
     "hero_natpis": "O Han Pijesku",
     "hero_naslov": "Han Pijesak kroz istoriju",
     "hero_podnaslov": "Od osmanskog karavanskog puta do savremenog doba",
-    "sidebar_naslov": "Historijski periodi",
+    "sidebar_naslov": "Istorijski periodi",
     "periodi": [
       {
         "id": 1,
@@ -635,7 +635,7 @@
     "misija_naslov": "Misija",
     "misija_tekst": "Turistička organizacija opštine Han Pijesak osnovana je 2023. godine kao najmlađa javna ustanova na području opštine, a sa radom počela 2024. godine. Njen osnovni cilj je promocija Han Pijeska kao turističke destinacije, razvoj turističke ponude i pozicioniranje opštine kao prepoznatljive vazdušne banje na turističkoj mapi Bosne i Hercegovine.",
     "vizija_naslov": "Vizija",
-    "vizija_tekst": "Han Pijesak kao atraktivna, održiva i prepoznatljiva planinska destinacija koja turistima nudi jedinstven spoj čistog planinskog zraka, netaknute prirode, bogate kulturne baštine i autentičnog gostoprimstva — tokom cijele godine.",
+    "vizija_tekst": "Han Pijesak kao atraktivna, održiva i prepoznatljiva planinska destinacija koja turistima nudi jedinstven spoj čistog planinskog vazduha, netaknute prirode, bogate kulturne baštine i autentičnog gostoprimstva — tokom cijele godine.",
     "rad_naslov": "Šta radimo?",
     "rad_stavka_1": "Promocija Han Pijeska na sajmovima turizma u regionu",
     "rad_stavka_2": "Organizacija i podrška kulturno-turističkim manifestacijama",
@@ -686,7 +686,7 @@
     "atrakcije": [
       {
         "naslov": "Dvorac Karađorđevića",
-        "opis": "Izgrađen početkom 20. vijeka, dvorac Karađorđevića svjedoči o bogatoj istoriji ovog kraja i vremenu kada je Han Pijesak bio omiljeno utočište kraljevske porodice. Danas fascinira svojom arhitekturom i pogledom na romanijsku prirodu.",
+        "opis": "Izgrađen početkom 20. vijeka, dvorac Karađorđevića svjedoči o bogatoj istoriji ovog kraja i vremenu kada je Han Pijesak bio omiljeno utočište kraljevske porodice. Danas fascinira svojom arhitekturom i pogledom na prirodu planine Javor.",
         "tag": "Istorija"
       },
       {
@@ -696,7 +696,7 @@
       },
       {
         "naslov": "Vazdušna banja",
-        "opis": "Zahvaljujući jedinstvenoj klimi i čistom planinskom vazduhu, Han Pijesak s ponosom nosi naziv vazdušne banje. Idealno odredište za odmor i oporavak — čist zrak i blaga planinska klima čekaju te tokom cijele godine.",
+        "opis": "Zahvaljujući jedinstvenoj klimi i čistom planinskom vazduhu, Han Pijesak s ponosom nosi naziv vazdušne banje. Idealno odredište za odmor i oporavak — čist vazduh i blaga planinska klima čekaju te tokom cijele godine.",
         "tag": "Zdravlje"
       }
     ]
@@ -713,7 +713,7 @@
     "uvod_kartice": [
       {
         "naziv": "Planinarenje i pješačenje",
-        "opis": "15+ označenih staza za sve nivoe"
+        "opis": "100+ označenih staza za sve nivoe"
       },
       {
         "naziv": "Biciklizam",
@@ -738,7 +738,7 @@
         "slikeOpisi": [
           "Vrani Kamen 2025",
           "Musala - krov Balkana",
-          "Vrhovima Romanije",
+          "Vrhovima Javora",
           "Bregoč, vrh Zelengore"
         ]
       },
@@ -845,7 +845,7 @@
       }
     ],
     "cta_naslov": "Doživite aktivnu prirodu",
-    "cta_tekst": "Han Pijesak vas čeka tokom cijele godine — pronađite smještaj, odaberite aktivnost i krenite u avanturu u srcu Romanije.",
+    "cta_tekst": "Han Pijesak vas čeka tokom cijele godine — pronađite smještaj, odaberite aktivnost i krenite u avanturu u srcu Javora.",
     "cta_staze": "Pogledaj staze",
     "cta_kontakt": "Kontaktirajte nas",
     "meta_title": "Sport i rekreacija",
@@ -948,7 +948,7 @@
     "aktivnosti_naslov": "Aktivnosti u prirodi",
     "aktivnosti_podnaslov": "Otkrijte što sve Han Pijesak nudi",
     "aktivnost_1_naziv": "Planinarenje",
-    "aktivnost_1_opis": "Staze kroz romanijsku šumu za sve nivoe kondicije — od lakih šetnji do zahtjevnih uspona.",
+    "aktivnost_1_opis": "Staze kroz šumu za sve nivoe kondicije — od lakih šetnji do zahtjevnih uspona.",
     "aktivnost_2_naziv": "Biciklizam",
     "aktivnost_2_opis": "Preko 40 km označenih biciklističkih staza kroz netaknutu prirodu Han Pijeska.",
     "aktivnost_3_naziv": "Šetnje kroz šumu",
@@ -957,7 +957,7 @@
     "aktivnost_4_opis": "Han Pijesak nudi idealne uslove za potpun odmor i regeneraciju u netaknutom planinskom ambijentu.",
     "saznaj_vise": "Saznaj više →",
     "cta_naslov": "Posjetite Han Pijesak",
-    "cta_tekst": "Planinska vazdušna banja čeka vas tokom cijele godine — pronađite smještaj i počnite planirati nezaboravan boravak u srcu Romanije.",
+    "cta_tekst": "Planinska vazdušna banja čeka vas tokom cijele godine — pronađite smještaj i počnite planirati nezaboravan boravak u srcu planine Javor.",
     "cta_smjestaj": "Pronađi smještaj",
     "cta_kontakt": "Kontaktirajte nas",
     "meta_title": "Zdravstveni turizam",
@@ -973,7 +973,7 @@
     "dvorac_opis_1": "Impozantna kraljevska rezidencija izgrađena između 1919. i 1924. godine za kralja Aleksandra Karađorđevića. Smještena na visini od 1.100 metara, dvorac je bio poznat po izuzetnom kvalitetu planinskog vazduha i miru koji je pružao kraljevskoj porodici.",
     "dvorac_opis_2": "Nakon decenija zapuštenosti i požara 2005. godine, objekat je u procesu obnove koja će mu vratiti nekadašnji sjaj i otvoriti ga za posjetioce kao kulturno-turistički centar.",
     "dvorac_dugme": "Saznaj više o dvorcu →",
-    "ostale_bedz": "Historijski lokaliteti",
+    "ostale_bedz": "Istorijski lokaliteti",
     "ostale_naslov": "Ostale znamenitosti",
     "ostale_podnaslov": "Han Pijesak čuva tragove različitih civilizacija i epoha — svaki lokalitet nosi svoju jedinstvenu priču",
     "z1_naziv": "Spomen-kosturnica na Boračkom brdu",
@@ -987,7 +987,7 @@
     "z3_opis": "Podzemni vojni objekat G3, smješten na vrhu Mala Igrišta, jedan je od najintrigantnijih lokaliteta na području Han Pijeska. Izgrađen pedesetih godina prošlog vijeka kao dio tajne vojne infrastrukture bivše Jugoslavije, služio je kao komunikacijsko i komandno čvorište. Sistem podzemnih hodnika i prostorija prostire se na procijenjenih 500 do 700 metara, što ovom objektu daje poseban mistični karakter. Danas predstavlja izuzetno zanimljivu destinaciju za ljubitelje vojne istorije, avanturizma i istraživanja skrivenih lokacija.",
     "z4_naziv": "Grob Jovana Tandarića",
     "z4_tip": "Istorijsko-spomen obilježje",
-    "z4_opis": "Grob Jovana Tandarića, poznatijeg kao Jovo Tandarija, nalazi se u selu Bobica i predstavlja jedinstveno mjesto vezano za hajdučku istoriju Romanije. Jovan Tandarić smatra se posljednjim hajdukom ovog kraja, čovjekom čije je ime ostalo zapisano u lokalnim predanjima i narodnim pričama. Njegov život simbolizuje duh slobode, otpora i legendarnu hajdučku tradiciju po kojoj je Romanija nadaleko poznata. Ovo mjesto danas predstavlja spoj istorije, legende i kolektivnog sjećanja Romanijskog područja.",
+    "z4_opis": "Grob Jovana Tandarića, poznatijeg kao Jovo Tandarija, nalazi se u selu Bobica i predstavlja jedinstveno mjesto vezano za hajdučku istoriju planine Javor. Jovan Tandarić smatra se posljednjim hajdukom ovog kraja, čovjekom čije je ime ostalo zapisano u lokalnim predanjima i narodnim pričama. Njegov život simbolizuje duh slobode, otpora i legendarnu hajdučku tradiciju po kojoj je ovo područje nadaleko poznato. Ovo mjesto danas predstavlja spoj istorije, legende i kolektivnog sjećanja ovog područja.",
     "z5_naziv": "Stari grad Pošijak",
     "z5_tip": "Istorijski lokalitet",
     "z5_opis": "Stari grad Pošijak predstavlja jedno od najstarijih poznatih utvrđenja na području Han Pijeska i značajan je svjedok srednjovjekovne istorije ovog kraja. Smatra se da je podignut između 11. i 12. vijeka na strateški važnoj lokaciji nedaleko od Pjenovca. Njegov položaj omogućavao je nadzor nad širim područjem i kontrolu važnih pravaca kretanja kroz planinski prostor istočne Bosne. Iako su danas sačuvani samo ostaci nekadašnjeg utvrđenja, lokalitet i dalje nosi snažan istorijski pečat i privlači ljubitelje arheologije, istorije i kulturne baštine.",
@@ -998,7 +998,7 @@
     "film_naslov": "Han Pijesak na velikom platnu",
     "film_p1": "Malo ko zna da je Han Pijesak bio kulisa jednog od najpoznatijih jugoslovenskih ratnih filmova — Partizanske eskadrile, snimljene 1979. godine.",
     "film_p2": "Film je prikazivao borbu partizanskih pilota tokom Drugog svjetskog rata, a netaknuta priroda i tereni oko Han Pijeska pružili su savršenu scenografiju za epske akcione scene. Planine, šume i otvoreni prostori opštine bili su idealni za snimanje vazduhoplovnih sekvenci.",
-    "film_p3": "Partizanska eskadrila ostaje jedna od najskupljih i najambicioznijih jugoslovenskih filmskih produkcija svog doba, a Han Pijesak ponosi se činjenicom da je bio dio te historije.",
+    "film_p3": "Partizanska eskadrila ostaje jedna od najskupljih i najambicioznijih jugoslovenskih filmskih produkcija svog doba, a Han Pijesak ponosi se činjenicom da je bio dio te istorije.",
     "film_detalj_film_labela": "Film",
     "film_detalj_film_vrijednost": "Partizanska eskadrila",
     "film_detalj_godina_labela": "Godina",

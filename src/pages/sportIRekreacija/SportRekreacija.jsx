@@ -34,6 +34,7 @@ import tk4 from "../../assets/sportRekreacija/tk4.jpg";
 import tkLogo from "../../assets/sportRekreacija/tkLogo.jpg";
 import fk1 from "../../assets/sportRekreacija/fk1.jpg";
 import fk2 from "../../assets/sportRekreacija/fk2.jpg";
+import fk3 from "../../assets/sportRekreacija/fk3.jpg";
 import kk1 from "../../assets/sportRekreacija/kk1.jpg";
 import kk2 from "../../assets/sportRekreacija/kk2.jpg";
 import kk3 from "../../assets/sportRekreacija/kk3.jpg";
@@ -48,7 +49,7 @@ const orgSlike = [
   [vis1, vis2, vis3, vis4],
   [javor1, javor2, javor3, javor4],
   [null, null, null, null],
-  [fk1, fk2],
+  [fk1, fk2, fk3],
   [kk1, kk2, kk3],
   [tk1, tk2, tk3, tk4],
   [kud1, kud2, kud3, kud4],
